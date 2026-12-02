@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Crossed Arms</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Hair and turned head">
+      <path class="hair" d="M136 38 Q127 39 125 31 Q119 27 125 21 Q124 13 134 15 Q138 10 145 15 Q152 14 154 23 Q155 32 147 35 Z"/>
+      <path class="fine" d="M129 25 Q130 19 137 20 M136 29 Q146 27 146 22"/>
+      <path class="skin" d="M139 66 L139 81 L130 88 L154 100 L169 87 L157 80 L157 66 Z"/>
+      <path class="skin" d="M135 43 Q139 30 153 32 Q169 33 170 48 L169 54 Q173 57 169 63 L166 64 Q161 75 154 75 Q146 75 139 66 Q133 66 132 60 Q131 56 134 55 Z"/>
+      <path class="hair" d="M134 58 Q125 43 134 33 Q142 24 157 29 Q169 31 172 44 L169 54 L165 52 L163 41 Q154 46 145 42 Q141 46 139 56 Q137 52 134 53 Z"/>
+      <path class="fine" d="M133 44 Q137 34 144 33 M143 38 Q150 32 158 33"/>
+    </g>
+    <g aria-label="Jeans and ankle boots">
+      <path class="dark" d="M115 337 L136 338 L136 354 L133 357 L102 358 Q99 355 104 352 L113 348 Z"/>
+      <path class="line" d="M102 355 Q117 355 135 351"/>
+      <path class="dark" d="M161 339 L181 338 L184 351 L194 357 Q198 361 193 363 L161 359 L160 352 Z"/>
+      <path class="line" d="M161 355 L192 360"/>
+      <path class="mid" d="M128 175 Q146 179 172 172 L179 194 Q183 213 181 239 L178 276 L183 338 Q174 345 160 341 L152 281 L143 229 L135 274 L137 337 Q126 343 113 339 L111 279 Q111 268 113 259 L115 216 Q115 195 128 175 Z"/>
+      <path class="line" d="M122 186 Q150 192 177 183 M142 190 L142 208 Q143 214 146 217 M143 219 L143 230 M127 190 Q125 201 117 204 M167 187 Q171 197 179 196 M139 193 L136 193 M114 277 Q119 281 125 280 M154 279 Q160 283 166 280 M113 332 Q123 334 136 331 M160 335 Q171 337 181 333"/>
+      <path class="fine" d="M130 185 L129 192 M162 187 L162 192 M119 211 Q122 211 125 207 M175 217 L173 258"/>
+    </g>
+    <g aria-label="Rolled sleeves and folded arms">
+      <path class="light" d="M137 82 Q144 91 155 90 L159 81 L174 86 Q182 88 187 98 L194 117 L178 125 L173 118 L172 146 L176 174 Q155 184 122 178 L126 149 L121 127 L116 128 L105 119 L114 99 Q118 91 126 87 Z"/>
+      <path class="line" d="M135 85 Q146 99 159 87 M108 115 L121 123 M178 119 L191 112 M128 159 Q134 166 141 166 M169 151 Q163 158 157 159 M127 174 Q139 177 150 175 M176 97 L174 111"/>
+      <path class="skin" d="M110 122 L124 128 L128 139 L151 132 L166 123 Q170 120 173 121 L170 126 L177 123 Q181 122 179 126 L177 129 Q179 131 176 133 L166 137 L158 140 L133 153 Q121 157 116 150 L109 136 Q106 130 110 122 Z"/>
+      <path class="skin" d="M180 124 L192 119 L190 138 Q188 151 180 153 L157 148 L139 142 Q132 141 127 138 L121 132 Q120 129 124 130 L132 134 L125 127 Q124 124 128 125 L134 129 L132 125 Q132 122 136 124 L144 131 L160 134 L178 137 Z"/>
+      <path class="line" d="M177 140 L182 138 M118 146 Q121 150 127 149 M138 134 L130 131 M169 130 L176 126"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

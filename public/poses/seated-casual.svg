@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Seated Casual</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Low studio seat">
+      <path class="line" d="M103 225 L183 225 L195 232 L195 240 L103 240 L95 233 Z M104 240 L104 298 M190 242 L190 291 M98 234 L191 234"/>
+    </g>
+    <g aria-label="Shoes">
+      <path class="light" d="M84 312 L102 319 L97 331 L101 336 Q102 340 98 341 L68 341 Q62 340 67 335 L74 331 Z"/>
+      <path class="line" d="M66 337 Q79 339 98 336 M76 331 L85 334 M80 328 L88 330"/>
+      <path class="light" d="M160 328 L180 325 L184 336 L194 341 Q198 345 193 347 L160 344 L155 340 Z"/>
+      <path class="line" d="M157 340 Q175 343 194 344 M180 334 L171 337"/>
+    </g>
+    <g aria-label="Jeans, one foot drawn closer to seat">
+      <path class="mid" d="M133 189 L178 184 Q189 193 190 208 Q191 221 180 230 L164 239 L171 260 Q173 270 174 283 L181 327 Q172 334 157 332 L145 288 L138 264 L128 235 L102 232 Q104 244 103 256 L104 282 L102 318 Q91 322 79 315 L80 269 L77 239 Q72 223 79 215 Q85 209 102 205 L123 202 Z"/>
+      <path class="line" d="M127 206 Q145 207 157 200 M131 213 Q146 212 154 207 M101 225 Q115 223 128 226 L143 228 M131 230 Q153 222 174 222 M159 237 Q155 239 149 245 M80 235 L93 241 M79 248 L88 252 M143 269 Q150 273 161 270 M80 308 Q91 313 103 309 M156 324 Q167 327 179 320"/>
+    </g>
+    <g aria-label="Head and blunt bob">
+      <path class="hair" d="M139 79 Q136 60 151 52 Q173 46 181 65 Q188 80 187 96 L191 112 Q174 120 160 114 L139 117 L132 111 Q139 94 139 79 Z"/>
+      <path class="skin" d="M151 91 L149 105 L138 113 L160 130 L175 116 L167 105 L166 91 Z"/>
+      <path class="skin" d="M146 65 Q159 55 169 64 Q177 69 176 82 L173 91 Q170 102 163 104 Q153 103 148 95 L144 88 Q139 85 140 81 Q141 78 144 80 Z"/>
+      <path class="hair" d="M141 85 Q137 76 140 66 Q143 52 157 51 Q177 49 182 68 Q177 73 172 73 L168 62 L168 75 L151 79 L148 73 L148 84 L145 88 L144 82 Z"/>
+      <path class="fine" d="M138 103 Q143 96 143 90 M179 83 Q178 98 183 108"/>
+    </g>
+    <g aria-label="Soft sweater and relaxed arms">
+      <path class="light" d="M149 103 Q156 114 166 105 L180 111 Q188 114 191 126 L198 155 Q201 164 197 171 L180 193 L182 200 Q168 209 136 211 L118 209 L122 192 L115 167 L101 170 Q94 171 89 162 Q88 157 93 148 L108 127 Q116 115 129 111 Z"/>
+      <path class="line" d="M148 106 Q156 120 169 110 M123 125 Q121 138 116 147 M101 147 Q105 146 110 147 M116 151 L125 154 L119 166 L106 166 M183 125 Q180 142 183 152 M185 155 L173 178 L184 185 M183 180 L175 190 M125 195 Q136 199 149 197 M126 202 Q150 206 176 196"/>
+      <path class="skin" d="M114 151 L125 155 L119 175 L114 185 L104 197 L101 204 Q99 207 98 203 L100 197 L94 202 Q90 204 92 199 L99 189 L103 180 L107 166 Z"/>
+      <path class="skin" d="M175 180 L185 185 L176 197 L162 204 L155 207 Q151 207 153 204 L160 199 L152 201 Q148 202 150 198 L161 191 L169 188 Z"/>
+      <path class="line" d="M103 191 L98 198 M161 197 L155 201"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

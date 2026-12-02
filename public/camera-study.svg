@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" fill="none">
+  <title>Vintage rangefinder camera</title>
+  <defs>
+    <pattern id="leather" width="6" height="5" patternUnits="userSpaceOnUse">
+      <path d="m0 3 1.4-1 .9.2m1.3 2.5 1.8-1.3M4.4.8l1-.6" stroke="#b6c49b" stroke-width=".65" opacity=".57"/>
+    </pattern>
+    <pattern id="metal" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="m-1 2 3-3m-2 6 5-5m-1 5 2-2" stroke="#d2d4aa" stroke-width=".5" opacity=".32"/>
+    </pattern>
+    <pattern id="knurl" width="4.5" height="7" patternUnits="userSpaceOnUse">
+      <path d="m-1 1 3 4m.2-5 3 4M-.5 5l3-5m.4 7 3-5" stroke="#c3c9a0" stroke-width=".66"/>
+    </pattern>
+    <g id="screw">
+      <circle r="2.2" fill="#344a3d" stroke="#b6c39b" stroke-width=".8"/>
+      <path d="m-1.3.9 2.6-1.8" stroke="#bcc9a0" stroke-width=".7"/>
+    </g>
+  </defs>
+  <g transform="translate(-16 -15) scale(1.13) rotate(-7 260 133)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Strap fittings and side shell -->
+    <path d="M408 92q14-10 21-4l4 8q2 5-7 9l-12 4-4-5 11-5q5-2 4-5-1-3-5-2l-8 4Z" fill="#273d32" stroke="#bbc7a0" stroke-width="1.4"/>
+    <path d="m81 91-11-1q-9 0-11 5l-1 9q0 7 7 7l11 1 1-6-11-1q-3 0-2-3l1-3q0-2 6-2l7 1Z" fill="#273d32" stroke="#b6c39b" stroke-width="1.4"/>
+    <path d="m385 72 29-19q7-3 10 4l-.5 128q-.2 7-8 12l-27 16-11-4Z" fill="#3a5041" stroke="#ced3ab" stroke-width="1.6"/>
+    <path d="m394 115 22-15q4-2 4 2l-.7 76q0 7-4 10l-21 13Z" fill="#23392f" stroke="#98a886"/>
+    <path d="m394 115 22-15q4-2 4 2l-.7 76q0 7-4 10l-21 13Z" fill="url(#leather)"/>
+    <path d="m397 204 20-13q5-4 6-8m-25-96 23-16m-24 40 23-15" stroke="#a6b597" stroke-width=".9"/>
+    <!-- Rangefinder housing, top plate and front assembly -->
+    <path d="m79 67 24-17q5-4 12-4l285 2q12 0 20 5l-23 18-13 7-297-1Z" fill="#526650" stroke="#d1d5ae" stroke-width="1.6"/>
+    <path d="m84 66 24-15q3-2 8-2l284 2q6 0 12 2l-22 15" stroke="#a5b596" stroke-width=".8"/>
+    <path d="M88 66q-12 0-13 12l.3 114q0 12 12 13l290 11q16 1 17-14l1.6-114q0-15-13-16Z" fill="#31483a" stroke="#d3d7ae" stroke-width="1.85"/>
+    <path d="M86 69q-7 0-8 8v23l313 10 .5-25q0-9-10-10Z" fill="#637260"/>
+    <path d="m80 98 309 11m-310-8 311 11m-307-42 298 7" stroke="#bfc8a1" stroke-width=".9"/>
+    <path d="M78.5 103 390 114l-1 79q0 9-10 10L87 193q-8 0-8-9Z" fill="#263c31" stroke="#a2b18f" stroke-width="1.1"/>
+    <path d="M78.5 103 390 114l-1 79q0 9-10 10L87 193q-8 0-8-9Z" fill="url(#leather)"/>
+    <path d="m88 196 290 11q11 1 14-9m-308 2 294 12q8 0 11-4" stroke="#b3bea0" stroke-width=".8"/>
+    <path d="m91 103-1 87m9-87-1 87m271-76-1 84" stroke="#6d8069" stroke-width=".7"/>
+    <!-- Rewind knob, accessory shoe, shutter release and advance dial -->
+    <path d="M98 52v8c1 7 45 9 49 0v-8Z" fill="#344b3d" stroke="#c7cfa4" stroke-width="1.2"/>
+    <path d="M99 52v8c3 7 43 9 47 0v-7Z" fill="url(#knurl)"/>
+    <ellipse cx="122.4" cy="52" rx="24.5" ry="6" fill="#5b6e56" stroke="#cbd2a8" stroke-width="1.3"/>
+    <ellipse cx="122" cy="51.7" rx="19" ry="3.5" stroke="#9eaf8c" stroke-width=".8"/>
+    <path d="m109 51 21-1 5 2-21 1Z" fill="#314638" stroke="#d0d4ac" stroke-width=".8"/>
+    <path d="m199 50 12-8 47 1 2 6-13 9-47-1Z" fill="#263c30" stroke="#cbd2a9" stroke-width="1"/>
+    <path d="m201 49 11-7 7 .2-11 7v3l-7-.2Zm36 1 11-7 9 .2-11 7v3l-9-.2Z" fill="#88987e" stroke="#c7cda8" stroke-width=".8"/>
+    <path d="m212 53 9-6 20 .3-9 6Z" fill="url(#metal)" stroke="#8c9e82" stroke-width=".7"/>
+    <path d="M290 51v5c1 5 28 7 30 0v-4" fill="#2e4437" stroke="#b6c39c"/>
+    <ellipse cx="305" cy="51.4" rx="15" ry="4" fill="#718167" stroke="#d5d7af" stroke-width="1"/>
+    <ellipse cx="305.5" cy="50.4" rx="7.3" ry="2.1" fill="#2e4537" stroke="#b5c29c" stroke-width=".8"/>
+    <path d="M336 49v9c1 9 46 11 51 0v-8Z" fill="#2c4235" stroke="#c2cda2" stroke-width="1.4"/>
+    <path d="M337 50v8c2 8 45 9 49 0v-8Z" fill="url(#knurl)"/>
+    <ellipse cx="361.3" cy="49.5" rx="25.6" ry="6.6" fill="#657961" stroke="#d3d7ac" stroke-width="1.3"/>
+    <ellipse cx="361.3" cy="49" rx="20.5" ry="4.4" stroke="#9ead89" stroke-width=".8"/>
+    <path d="m358 47 8-.5 28 9 4 3-5 2-36-9q-3-2 1-4Z" fill="#a6b397" stroke="#ced4ac"/>
+    <ellipse cx="361" cy="49.5" rx="2.6" ry="1.25" fill="#52654f" stroke="#c3cda7" stroke-width=".65"/>
+    <!-- Paired optical windows -->
+    <path d="m94 73 48 1q3 0 3 3v16q0 3-3 3l-48-2q-3 0-3-3V76q0-3 3-3Z" fill="#263c30" stroke="#d4d8b0" stroke-width="1.1"/>
+    <path d="m97 76 41 1v15l-41-1Z" fill="#435e50" stroke="#99af93" stroke-width=".9"/>
+    <path d="m102 78 12 .4-12 8Zm20 .5 3.5.1-13 11h-3Z" fill="#b3c6a7" opacity=".72"/>
+    <path d="m157 76 18 .5v17.8l-18-.6Z" fill="#7a8b72" stroke="#cad2ac" stroke-width="1"/>
+    <path d="m160 79 12 .3v12l-12-.3Z" fill="#bcc6a0" stroke="#3c5443" stroke-width=".8"/>
+    <path d="m314 81 41 1q3 0 3 3v15q0 3-3 3l-41-1.6q-3 0-3-3V84q0-3 3-3Z" fill="#344d3e" stroke="#d0d6ad" stroke-width="1.15"/>
+    <path d="m316 85 36 1v12l-36-1Z" fill="#516957" stroke="#98af91" stroke-width=".85"/>
+    <path d="m321 87 10 .3-10 7Zm16 .5 3 .1-9 7.8-3-.1Z" fill="#a9ba9b" opacity=".7"/>
+    <use href="#screw" x="85" y="96"/><use href="#screw" x="384" y="104"/>
+    <use href="#screw" x="84" y="198"/><use href="#screw" x="381" y="209"/>
+    <!-- Self timer lever and small release button -->
+    <ellipse cx="146.5" cy="128" rx="8" ry="8.8" fill="#455e4b" stroke="#b4c09b"/>
+    <path d="m145 123 7 1 10 25q1 5-3 7t-7-3l-10-25q-1-3 3-5Z" fill="#6e8165" stroke="#d1d6ae" stroke-width="1.15"/>
+    <path d="m147 128 10 23" stroke="#334b3b" stroke-width="1.2"/>
+    <use href="#screw" x="147" y="127"/>
+    <circle cx="307" cy="155" r="7.8" fill="#304637" stroke="#c0cba2" stroke-width="1.15"/>
+    <circle cx="307" cy="155" r="4.4" fill="#60745b" stroke="#bcca9f" stroke-width=".8"/>
+    <!-- Lens mount and stepped concentric barrel -->
+    <g transform="rotate(-5 239 153)">
+      <ellipse cx="244" cy="151" rx="58" ry="59" fill="#485f4a" stroke="#d1d6ab" stroke-width="1.5"/>
+      <ellipse cx="244" cy="151" rx="54.5" ry="55.6" stroke="#a5b595" stroke-width=".9"/>
+      <path d="M234 95q30-3 48 17 17 18 15 42-1 40-35 55l-24 5-22-111Z" fill="#50654f" stroke="#d1d6ac" stroke-width="1.25"/>
+      <ellipse cx="236" cy="154" rx="57.5" ry="59" fill="#304736" stroke="#c8d1a5" stroke-width="1.6"/>
+      <ellipse cx="234" cy="154" rx="53.4" ry="55.4" stroke="#b6c39c" stroke-width="1"/>
+      <path d="M230 100c34-4 60 22 60 53 1 28-14 52-45 59l-21 2-26-105Z" fill="#687a5f" stroke="#c9d0a8" stroke-width="1.3"/>
+      <path d="M230 100c34-4 60 22 60 53 1 28-14 52-45 59l-21 2-26-105Z" fill="url(#knurl)"/>
+      <ellipse cx="225" cy="157" rx="54.8" ry="57.1" fill="#374d3b" stroke="#d4d7af" stroke-width="1.6"/>
+      <ellipse cx="225" cy="157" rx="51.3" ry="53.5" stroke="#aebd94" stroke-width="1"/>
+      <path d="M221 104q26-2 43 18t12 45q-6 34-40 46l-14 2-17-101Z" fill="#596e53" stroke="#bcc9a0"/>
+      <ellipse cx="217" cy="160" rx="50.6" ry="53.2" fill="#344b3b" stroke="#d8dbb3" stroke-width="1.65"/>
+      <ellipse cx="217" cy="160" rx="47" ry="49.6" stroke="#bec9a0" stroke-width=".85"/>
+      <ellipse cx="217" cy="160" rx="44" ry="46.2" stroke="#afbd97" stroke-width="2.1" stroke-dasharray=".5 4.7"/>
+      <ellipse cx="217" cy="160" rx="40.8" ry="43.3" fill="#233a30" stroke="#d0d7ac" stroke-width="1.2"/>
+      <ellipse cx="217" cy="160" rx="36.5" ry="39.2" stroke="#9eaf92" stroke-width="1.15"/>
+      <ellipse cx="217" cy="160" rx="32.2" ry="34.9" fill="#354f40" stroke="#758e75" stroke-width=".9"/>
+      <path d="m196 137 22-7 22 12 7 21-13 23-23 6-20-16-3-20Z" fill="#294235" stroke="#8da68a" stroke-width=".75"/>
+      <path d="m196 137 25 7 19-2m7 21-18-12-11-21m16 56-5-22 11-22m-29 50 6-20 30-9m-56 13 20-7 23 17m-46-30 20 1 3 35m-15-55 12 20 3 12 6 3 12-8v-13l-8-7-13 13" stroke="#9bad8f" stroke-width=".7" opacity=".72"/>
+      <path d="M190 146q7-17 24-20m-28 29q.4-3.1 1.5-5.8M233 190q8-4 12-11" stroke="#ccdab3" stroke-width="2" opacity=".84"/>
+      <path d="M182 135q6-10 17-16m33 79q12-4 18-15" stroke="#b3c3a0" stroke-width=".8"/>
+    </g>
+    <path d="m113 176 1.8 3 1.7-2.8m-7.1 6 7 .2m249-56 7 1m-7 2 7 1" stroke="#91a384" stroke-width=".7"/>
+  </g>
+</svg>

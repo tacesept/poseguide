@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Walking Shot</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Moving legs and low trainers">
+      <path class="dark" d="M117 174 Q136 179 157 174 L167 181 Q175 193 177 211 L184 254 Q193 269 202 279 L225 304 L214 323 Q195 309 184 298 L157 277 Q149 270 145 257 L136 227 L127 262 L115 290 L94 337 L73 331 L88 282 Q94 266 99 250 L108 214 Q108 190 117 174 Z"/>
+      <path class="line" d="M113 187 Q137 193 166 185 M124 194 Q121 205 112 208 M149 191 Q149 206 142 215 L136 227 M95 265 Q102 269 108 268 M148 259 Q154 268 164 269 M151 248 L160 257 M80 323 L96 327 M211 310 L221 300"/>
+      <path class="light" d="M75 327 L93 333 L91 344 L94 351 Q93 356 89 356 L54 356 Q48 352 55 349 L66 344 Z"/>
+      <path class="line" d="M52 352 Q69 354 91 351 M67 344 L78 347 M70 341 L81 344"/>
+      <path class="light" d="M218 307 L228 301 Q231 300 236 306 L242 314 L237 322 L228 337 Q223 343 218 340 Q215 337 218 331 L222 320 L214 318 Z"/>
+      <path class="line" d="M238 312 Q233 328 220 338 M223 321 L228 324 M224 317 L231 321"/>
+    </g>
+    <g aria-label="Face turned into the stride">
+      <path class="skin" d="M130 65 Q134 77 129 83 L124 91 L152 103 L165 89 L150 77 L149 62 Z"/>
+      <path class="skin" d="M122 40 Q129 26 145 32 Q160 39 157 52 L153 62 Q149 71 138 75 Q130 77 125 69 L123 65 L119 64 L119 58 L116 55 Q116 53 120 51 Z"/>
+      <path class="hair" d="M119 49 Q117 42 122 36 Q115 35 119 30 Q124 24 133 26 Q140 19 149 25 Q164 27 164 40 Q168 49 158 61 L150 69 L147 66 L149 59 Q155 55 153 51 Q151 47 147 53 L145 55 L142 48 L139 41 Q130 47 119 49 Z"/>
+      <path class="fine" d="M125 34 Q136 35 144 29 M153 31 Q159 34 158 41"/>
+    </g>
+    <g aria-label="Far swinging arm">
+      <path class="skin" d="M155 111 L172 107 L181 132 L201 149 L215 157 L224 159 Q228 162 223 163 L218 162 L226 168 Q229 173 224 171 L217 168 Q222 174 218 174 L209 170 L203 164 L174 146 Q169 143 167 137 Z"/>
+    </g>
+    <g aria-label="Open overshirt in motion">
+      <path class="light" d="M131 81 Q140 88 148 78 L160 87 L167 136 L169 174 Q149 179 117 179 L117 141 L111 109 Z"/>
+      <path class="mid" d="M129 81 L134 84 Q125 103 124 124 L118 174 L109 182 L98 181 Q107 156 108 134 L100 132 L105 107 Q108 91 117 87 Z"/>
+      <path class="mid" d="M149 79 L159 82 L170 89 Q177 93 180 106 L184 119 L171 126 L168 121 L170 145 Q174 161 184 177 L168 185 L154 179 Q144 158 142 131 Q139 108 149 79 Z"/>
+      <path class="line" d="M129 82 L118 91 L123 96 L117 102 M150 82 L159 91 L151 96 L156 103 L144 113 M169 98 Q167 112 171 121 M172 120 L182 115 M150 145 Q155 159 166 164 M166 175 L179 173"/>
+    </g>
+    <g aria-label="Near arm swings forward">
+      <path class="skin" d="M108 116 L124 124 L111 151 Q108 158 103 162 L84 176 L77 185 L69 188 Q64 189 66 186 L72 181 L66 183 Q61 183 65 180 L70 176 L66 178 Q61 178 65 174 L74 167 L81 166 L97 149 Z"/>
+      <path class="mid" d="M116 89 Q126 88 131 99 Q134 107 127 122 L124 132 Q113 131 102 123 L106 106 Q109 94 116 89 Z"/>
+      <path class="line" d="M103 118 Q115 125 126 126 M122 98 Q125 107 121 113 M102 152 L104 147 M75 173 L69 178"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

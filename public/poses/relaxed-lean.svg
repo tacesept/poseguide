@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Relaxed Lean</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Shoes and bent leg">
+      <path class="light" d="M128 333 L148 333 L149 348 L154 353 Q157 357 151 359 L117 359 Q112 357 116 354 L125 350 Z"/>
+      <path class="line" d="M116 355 Q132 357 152 354 M127 349 L138 351"/>
+      <path class="light" d="M178 281 L191 274 L198 282 L198 292 L204 309 Q205 315 200 315 Q190 311 188 304 L183 294 L176 288 Z"/>
+      <path class="line" d="M198 285 Q193 293 200 308 M183 289 L189 286"/>
+      <path class="mid" d="M130 173 L169 177 Q178 186 178 206 L177 236 Q177 247 171 254 L164 259 L189 275 Q189 285 178 293 L143 272 Q138 271 135 263 L138 280 L149 335 Q141 342 127 338 L109 277 Q107 269 110 259 L116 214 Q118 190 130 173 Z"/>
+      <path class="line" d="M121 185 Q149 192 175 188 M147 191 L145 211 L139 216 M139 217 L135 263 M166 201 Q169 210 177 214 M137 257 Q144 249 164 244 M164 259 Q156 258 150 261 M112 271 L124 275 M124 330 L147 327 M175 279 L185 273"/>
+    </g>
+    <g aria-label="Collar, asymmetric curls, head tilted left">
+      <path class="skin" d="M129 66 L129 82 L119 90 L143 104 L158 91 L145 78 L145 63 Z"/>
+      <path class="skin" d="M121 44 Q126 32 140 36 Q154 38 157 53 L156 62 L158 68 Q155 74 151 72 Q148 80 141 81 Q132 79 128 72 Q120 64 119 54 L117 51 Z"/>
+      <path class="hair" d="M121 57 Q116 57 115 51 Q108 49 111 43 Q106 38 113 34 Q110 26 118 26 Q120 18 128 23 Q135 19 140 24 Q149 20 152 29 Q161 30 158 37 Q164 42 159 48 L155 54 L151 58 L149 49 Q143 51 138 44 Q132 47 128 44 Q124 50 121 49 Z"/>
+      <path class="fine" d="M117 36 Q119 31 124 34 M130 31 Q131 27 137 29 M144 36 Q150 31 153 36"/>
+    </g>
+    <g aria-label="Leaning cardigan and shirt">
+      <path class="light" d="M128 82 Q134 90 144 80 L157 88 L164 119 L167 179 Q145 188 123 177 L117 118 Z"/>
+      <path class="mid" d="M126 81 L130 84 Q123 107 128 135 L133 181 Q119 186 108 181 L101 149 L96 149 Q88 151 85 145 Q82 136 90 124 L102 102 Q106 95 115 89 Z"/>
+      <path class="mid" d="M145 80 L155 83 L169 91 Q177 96 180 105 L188 119 L208 110 L216 120 L196 138 Q189 143 183 139 L169 131 L174 152 L180 180 Q168 188 155 185 L148 150 Q143 129 142 109 Z"/>
+      <path class="line" d="M126 83 L117 95 L121 100 L116 106 L127 133 M147 82 L156 92 L151 99 L158 105 L146 128 M102 128 L99 137 L108 141 M108 138 L120 160 L113 170 L103 164 M109 174 L132 176 M155 177 Q165 180 178 174 M168 103 Q167 117 172 126 M182 120 L188 125 M204 113 L211 123 M123 148 L125 161"/>
+      <path class="skin" d="M209 111 L215 102 L220 95 Q223 92 225 94 L224 99 L230 95 Q234 95 230 99 L225 104 L231 101 Q235 101 232 104 L225 111 L216 119 Z"/>
+    </g>
+    <g aria-label="Edge supporting the bent elbow">
+      <path class="fine" d="M188 142 L232 142 M195 145 L232 145 M228 146 L228 188"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

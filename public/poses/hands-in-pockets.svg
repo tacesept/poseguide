@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Hands in Pockets</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Sneakers and loose trousers">
+      <path class="light" d="M116 338 L137 340 L136 352 L133 357 L104 358 Q99 356 102 352 L109 349 Z"/>
+      <path class="line" d="M102 354 Q118 355 134 352 M115 347 L123 349 M118 344 L127 346"/>
+      <path class="light" d="M158 338 L179 337 L182 347 L192 352 Q196 358 192 360 L159 357 L156 352 Z"/>
+      <path class="line" d="M158 351 Q173 356 193 356 M178 346 L170 348 M181 349 L174 351"/>
+      <path class="dark" d="M116 173 Q144 181 177 173 L180 194 L179 229 L183 261 L181 288 L181 338 Q174 344 158 342 L156 304 L152 281 L146 240 L141 270 L139 302 L138 340 Q126 344 112 340 L113 330 L109 323 L111 289 Q109 273 113 259 L110 213 Z"/>
+      <path class="line" d="M120 182 Q143 188 171 181 M144 188 L145 210 L148 216 M147 214 L146 240 M114 208 Q122 203 126 195 M178 202 Q168 200 166 192 M114 241 L129 243 L127 256 L113 255 Z M114 246 L126 247 M171 239 L179 238 M115 271 L123 278 M153 270 L161 277 M111 323 Q122 327 131 325 M158 330 Q167 335 178 331 M114 336 L135 337"/>
+    </g>
+    <g aria-label="Head in profile and collar">
+      <path class="skin" d="M138 65 L139 82 L131 89 L152 109 L171 89 L157 80 L157 66 Z"/>
+      <path class="skin" d="M134 45 Q135 32 149 32 Q164 32 168 44 L169 51 L173 58 L170 61 L169 68 Q164 76 155 77 Q146 76 141 68 Q135 68 134 61 Q131 59 133 55 Z"/>
+      <path class="hair" d="M132 60 Q129 55 131 46 Q126 42 131 36 Q124 36 128 31 Q132 27 137 28 Q140 22 146 25 Q152 20 157 24 Q166 22 170 29 Q179 32 173 39 Q171 43 164 44 L155 43 Q151 45 147 45 L143 58 L139 55 Q135 52 136 60 L139 64 L137 68 Z"/>
+      <path class="fine" d="M136 35 Q142 34 145 30 M149 32 Q154 27 158 29 M161 35 Q166 36 169 31"/>
+    </g>
+    <g aria-label="Open bomber and tee with both wrists tucked inside pockets">
+      <path class="light" d="M139 86 Q149 93 157 85 L169 92 L168 182 Q148 188 124 182 L121 96 Z"/>
+      <path class="line" d="M139 89 Q149 99 159 89 M132 165 Q140 168 147 168 M130 179 Q146 182 160 179"/>
+      <path class="mid" d="M135 82 L140 86 Q137 106 137 125 L134 181 Q123 184 112 181 L110 168 Q102 169 99 162 L91 143 Q91 139 93 131 L102 102 Q105 94 114 90 L128 86 Z"/>
+      <path class="mid" d="M158 82 L168 85 L180 91 Q187 94 190 103 L203 137 Q206 144 202 152 L193 166 Q189 172 183 170 L181 182 Q169 184 160 183 Q158 159 159 134 Q161 107 158 82 Z"/>
+      <path class="line" d="M133 85 L123 94 L131 99 L126 107 L134 113 M161 85 L173 93 L167 98 L173 104 L161 114 M112 103 Q110 115 107 123 M103 137 Q108 135 112 137 L123 151 L115 161 Q111 167 110 168 M95 143 Q101 145 107 151 M118 151 L123 146 L129 153 L119 165 L114 161 M181 102 Q182 114 187 126 M195 136 Q187 135 182 142 L175 150 L183 163 L190 166 M173 148 L179 144 L188 158 L182 163 Z M111 174 Q120 178 133 176 M161 176 Q171 179 182 174"/>
+      <path class="fine" d="M113 126 L119 129 M105 111 L101 132 M184 127 L179 130 M129 116 L127 138 M164 121 L165 149 M117 178 L118 182 M123 179 L123 183 M171 179 L172 183"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

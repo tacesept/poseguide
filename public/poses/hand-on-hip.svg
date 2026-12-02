@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Hand on Hip</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Long hair, neck and head">
+      <path class="hair" d="M135 42 Q134 26 151 26 Q168 24 174 41 Q176 53 178 67 Q181 83 191 92 Q178 103 162 96 L146 88 L129 93 Q139 71 135 58 Z"/>
+      <path class="skin" d="M143 64 L141 81 L130 88 Q148 105 169 89 L158 80 L158 65 Z"/>
+      <path class="skin" d="M139 41 Q148 30 161 38 Q168 42 167 54 L164 63 Q161 72 153 74 Q145 74 139 65 L136 59 Q133 58 133 53 Q133 50 137 51 Z"/>
+      <path class="hair" d="M134 55 Q129 43 137 33 Q146 22 159 28 Q170 32 171 46 Q164 44 158 36 Q152 46 142 50 L138 57 L137 53 Z"/>
+      <path class="fine" d="M138 42 Q145 39 150 32 M171 63 Q172 82 181 88 M166 71 Q166 80 172 87"/>
+    </g>
+    <g aria-label="Skirt and knee boots">
+      <path class="skin" d="M130 191 L151 195 L148 227 L140 271 L133 282 L120 272 L122 239 Z"/>
+      <path class="skin" d="M151 193 L173 190 Q177 206 172 224 L164 252 Q162 262 164 276 L149 280 Q144 259 146 248 L147 225 Z"/>
+      <path class="dark" d="M120 259 Q129 264 143 263 L137 284 L132 323 L130 341 L133 352 L131 359 L124 359 L122 352 Q116 358 107 360 L95 359 Q94 355 102 351 L115 341 L116 318 Z"/>
+      <path class="dark" d="M148 265 Q157 270 165 264 L170 299 L177 335 L181 345 L186 352 Q189 357 183 357 L166 352 L161 348 L159 354 L154 352 L154 342 L158 333 L153 306 Z"/>
+      <path class="line" d="M120 269 Q128 273 139 270 M151 275 L164 274 M118 324 L123 329 M160 328 Q167 332 173 330 M102 356 Q113 357 123 347 M165 346 L181 353"/>
+      <path class="mid" d="M132 153 Q150 160 164 152 Q176 165 177 192 L179 212 Q158 224 118 215 L123 188 Q124 167 132 153 Z"/>
+      <path class="line" d="M127 165 Q146 171 169 162 M153 170 L148 214 M161 174 Q166 177 173 176 M122 210 Q137 216 150 215"/>
+    </g>
+    <g aria-label="Sleeveless draped top">
+      <path class="light" d="M139 82 L145 92 L157 82 L169 87 Q168 99 175 114 Q176 128 167 140 L166 155 Q150 166 128 158 L132 144 L125 119 Q129 104 128 90 Z"/>
+      <path class="line" d="M139 83 Q141 99 150 105 L159 85 M133 131 Q142 140 152 140 M163 146 Q156 152 145 153"/>
+    </g>
+    <g aria-label="One long arm and one arm angled to waist">
+      <path class="skin" d="M128 91 Q119 91 115 103 L108 136 Q105 147 106 159 L109 185 L107 197 L108 205 Q111 210 112 204 L112 198 L114 204 Q117 207 117 203 L116 193 L115 183 L118 150 L123 133 L128 116 Q132 101 128 91 Z"/>
+      <path class="skin" d="M170 88 Q178 88 184 99 L203 128 Q208 134 207 139 Q206 144 201 146 L174 157 L166 162 L157 163 Q154 162 158 159 L162 157 L157 158 Q153 158 157 155 L165 150 L175 150 L194 136 Q181 125 175 114 Q169 106 170 88 Z"/>
+      <path class="line" d="M196 135 L200 137 M164 155 L171 152 M113 193 L113 199 M111 148 L110 158"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

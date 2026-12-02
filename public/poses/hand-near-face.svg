@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Hand Near Face</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Swaying loose hair behind head">
+      <path class="hair" d="M111 91 Q111 56 136 47 Q161 36 178 54 Q193 66 191 90 Q188 110 197 126 Q209 144 202 168 Q194 189 206 207 Q183 215 166 200 Q152 207 131 201 Q109 209 94 197 Q105 186 103 171 Q98 158 104 142 Q112 120 111 91 Z"/>
+      <path class="fine" d="M186 96 Q179 121 190 139 Q199 153 189 175 M111 142 Q106 156 112 171 M180 143 Q188 159 181 170"/>
+    </g>
+    <g aria-label="Tilted head and throat">
+      <path class="skin" d="M131 122 Q136 142 128 155 L108 168 L145 195 L175 168 L158 155 Q151 146 155 129 Z"/>
+      <path class="skin" d="M118 74 Q130 51 152 55 Q176 59 177 79 L174 93 L169 109 Q169 123 155 134 Q148 141 139 140 Q125 137 117 125 L112 113 Q106 113 104 105 Q103 99 108 97 L112 97 Z"/>
+      <path class="hair" d="M109 103 Q98 94 104 78 Q102 60 117 49 Q126 38 138 38 Q156 31 172 42 Q192 54 189 76 Q188 88 179 101 L171 112 L173 92 Q178 78 166 63 Q157 73 143 78 Q129 83 122 92 L115 101 L113 108 L110 99 Z"/>
+      <path class="line" d="M111 82 Q112 65 128 56 Q140 47 153 47 M120 81 Q129 71 140 66 Q150 61 157 53 M171 51 Q183 62 182 76"/>
+      <path class="fine" d="M109 102 Q113 103 114 109"/>
+    </g>
+    <g aria-label="Knitted top and far sleeve">
+      <path class="mid" d="M117 157 L129 152 Q137 169 152 168 L158 151 L174 158 L193 168 Q211 177 212 202 L217 250 L225 301 Q226 314 217 325 L200 336 L197 352 Q141 367 82 347 L85 328 Q71 331 64 321 Q58 313 61 299 L69 241 L73 205 Q76 185 86 175 Q100 164 117 157 Z"/>
+      <path class="light" d="M124 153 L129 147 Q139 159 151 158 L158 146 L163 153 L160 171 L149 182 L131 170 Z"/>
+      <path class="line" d="M126 155 L132 168 M131 154 L137 167 M139 159 L144 171 M154 159 L151 173 M161 156 L157 168 M87 188 Q93 201 90 220 M206 194 Q201 215 202 234 M200 256 Q205 275 207 289 M185 284 Q202 281 213 293 M116 302 Q136 287 161 285 M90 333 Q129 344 172 339 M86 340 Q140 353 195 341"/>
+    </g>
+    <g aria-label="Hand resting against cheek, varied finger lengths">
+      <path class="skin" d="M91 223 L103 192 L110 173 Q113 166 111 158 L106 146 Q104 142 105 137 L107 124 L110 114 Q111 111 113 113 L112 128 L113 136 L116 127 L118 113 Q120 109 122 112 L121 128 L120 137 L124 131 L128 120 Q130 117 132 120 L129 134 L125 143 L130 139 L135 134 Q140 132 137 138 L131 146 L125 152 L128 150 L136 147 Q140 147 138 151 L129 158 L124 165 L117 171 L115 190 L112 225 Z"/>
+      <path class="fine" d="M112 139 L111 145 M119 141 L117 147 M123 147 L119 153 M128 155 L121 159"/>
+    </g>
+    <g aria-label="Raised sleeve crosses the body">
+      <path class="mid" d="M88 204 Q101 208 117 206 L118 221 Q124 243 129 261 Q134 278 129 294 Q121 311 106 314 Q88 312 85 295 L79 254 Q78 231 84 215 Z"/>
+      <path class="line" d="M84 216 Q98 222 118 218 M89 208 L88 216 M94 210 L93 217 M101 211 L100 218 M108 211 L108 218 M114 210 L114 216 M85 250 Q91 263 99 269 M122 263 Q117 276 108 281 M89 289 Q97 302 106 303 M127 293 Q147 283 165 286 L197 293 M131 303 Q151 296 173 299"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

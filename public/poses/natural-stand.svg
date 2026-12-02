@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Natural Stand</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Neck and head">
+      <path class="skin" d="M140 67 Q143 78 137 85 L126 91 Q147 112 172 87 L158 82 Q155 76 158 66 Z"/>
+      <path class="skin" d="M136 42 Q140 30 153 32 Q169 33 170 47 L169 56 Q172 57 169 63 L166 64 Q163 72 157 76 Q153 78 147 75 Q140 72 138 63 Q134 63 133 57 Q132 54 135 54 Z"/>
+      <path class="hair" d="M133 61 Q128 55 131 44 Q129 37 136 32 Q142 25 154 27 Q165 26 170 37 Q175 46 170 59 L167 65 L166 54 Q163 47 163 40 Q151 50 139 49 Q135 51 135 55 Q136 64 141 68 Q135 67 133 61 Z"/>
+      <path class="fine" d="M136 44 Q144 43 152 35 M156 32 Q147 43 140 45 M166 36 Q169 40 170 49"/>
+    </g>
+    <g aria-label="Bare arms">
+      <path class="skin" d="M125 93 Q118 95 116 105 L110 143 Q108 154 108 164 L106 193 Q105 199 107 202 L109 210 Q111 213 112 210 L111 201 L114 206 Q117 208 116 204 L115 194 L114 190 Q118 167 122 151 L133 112 Z"/>
+      <path class="fine" d="M109 192 Q110 195 111 196 M116 155 Q113 160 113 165"/>
+      <path class="skin" d="M169 91 Q178 91 181 105 Q183 123 186 140 L190 164 Q191 168 188 176 L181 200 L178 212 Q177 216 175 214 L176 203 L173 209 Q171 211 171 207 L174 194 L181 166 Q174 150 172 140 L164 110 Z"/>
+      <path class="fine" d="M184 163 L184 172 M178 199 L177 208"/>
+    </g>
+    <g aria-label="Wide-leg tailored trousers and shoes">
+      <path class="dark" d="M121 344 L144 345 L144 357 Q148 361 146 364 L117 364 Q113 362 117 357 Z"/>
+      <path class="line" d="M117 360 Q124 362 145 360"/>
+      <path class="dark" d="M156 344 L173 344 L175 355 Q177 358 183 360 Q186 364 181 365 L155 364 Q150 363 152 358 Z"/>
+      <path class="line" d="M153 360 Q167 363 182 362"/>
+      <path class="mid" d="M128 170 Q148 175 170 166 L176 187 Q180 202 177 225 L171 273 Q170 283 172 301 L176 346 Q167 352 152 349 L145 299 L139 269 L132 317 L143 347 Q138 351 118 349 L109 324 Q107 319 110 304 L115 261 L118 219 Q118 199 122 186 Z"/>
+      <path class="line" d="M122 184 Q145 190 173 180 M144 187 L143 206 Q141 212 139 214 M141 213 Q140 238 139 269 M129 191 Q126 205 121 209 M163 185 Q168 197 175 197 M156 196 Q155 220 154 231 M118 308 Q114 321 120 327 M169 284 Q166 293 167 301 M119 345 Q128 347 139 344 M153 344 Q163 347 174 342"/>
+      <path class="fine" d="M145 192 L148 191 M124 184 L124 190 M167 180 L168 186 M130 219 Q127 246 123 262"/>
+    </g>
+    <g aria-label="Fitted sleeveless top">
+      <path class="light" d="M138 83 Q139 93 149 94 Q157 94 160 84 L170 88 Q168 98 173 112 L176 120 Q173 136 170 151 L172 169 Q150 180 123 173 Q129 155 126 144 L122 119 Q128 106 126 91 Z"/>
+      <path class="line" d="M130 90 Q132 106 124 120 M166 89 Q164 105 173 117 M138 86 Q141 97 150 97 Q157 96 161 89 M132 148 Q137 152 145 152 M166 156 Q156 164 146 164 M127 168 Q140 170 147 169"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

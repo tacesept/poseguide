@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Over the Shoulder</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Low ponytail and back of neck">
+      <path class="hair" d="M120 113 Q107 105 100 116 Q94 125 98 137 Q103 151 94 167 Q85 182 89 199 Q92 212 83 223 Q101 224 111 210 Q127 211 132 198 Q143 182 133 160 Q124 143 131 130 Z"/>
+      <path class="fine" d="M108 126 Q116 146 104 166 Q96 180 99 196 M117 151 Q127 177 117 192 M98 204 Q98 212 94 216"/>
+      <path class="skin" d="M133 123 Q140 148 128 166 L108 181 Q123 208 159 203 L184 182 Q158 170 158 149 L163 133 Z"/>
+    </g>
+    <g aria-label="Three-quarter face looking back to the right">
+      <path class="skin" d="M122 87 Q123 59 148 51 Q175 46 189 68 Q195 79 193 98 L197 108 Q200 112 197 114 L192 116 L191 125 L188 127 L187 133 Q182 144 173 146 Q160 143 152 137 L140 122 Q132 125 126 117 Q120 109 124 104 Z"/>
+      <path class="hair" d="M123 118 Q109 118 105 107 Q100 97 104 86 Q100 72 108 59 Q115 45 133 43 Q152 29 173 40 Q188 44 193 61 Q202 73 195 92 Q189 87 189 76 Q175 76 163 61 Q160 82 143 94 L137 107 Q134 100 128 102 Q122 104 127 113 L132 118 L133 127 Q125 126 123 118 Z"/>
+      <path class="line" d="M109 95 Q115 83 127 76 Q146 67 152 51 M115 99 Q127 86 143 77 M167 48 Q184 51 188 65"/>
+      <path class="fine" d="M113 65 Q122 51 138 51 M142 91 L153 78 M128 108 Q132 105 134 112"/>
+    </g>
+    <g aria-label="Turned shoulder and collared denim jacket">
+      <path class="mid" d="M124 165 Q137 175 158 170 L171 170 L183 177 Q193 185 196 200 L203 236 L209 281 L214 337 Q198 354 163 356 L91 346 L79 320 L77 274 L70 215 Q68 196 87 183 L101 174 Z"/>
+      <path class="mid" d="M91 190 Q102 182 117 193 Q127 205 124 226 L118 268 Q117 284 118 302 L122 337 Q113 349 89 345 L81 319 L73 283 L68 233 Q66 207 76 197 Z"/>
+      <path class="light" d="M123 165 Q140 172 158 166 L168 163 L179 174 Q171 182 157 185 L135 182 L111 193 L98 180 Z"/>
+      <path class="line" d="M107 179 L113 186 L134 177 Q153 183 171 172 M117 195 Q126 213 120 235 M127 211 Q153 199 183 195 M129 216 Q156 204 184 199 M155 207 Q166 231 168 257 L178 334 M160 206 Q172 235 174 255 M187 191 Q185 211 194 233 M193 252 Q202 265 201 281 M76 238 Q89 243 100 241 M79 267 Q89 275 101 275 M116 283 Q108 291 97 293 M82 322 Q96 325 118 318 M87 337 Q100 340 120 331 M122 329 Q153 340 172 333 L210 318 M124 337 Q170 350 210 328"/>
+      <path class="fine" d="M131 211 L139 208 M144 207 L152 205 M158 203 L166 201 M172 200 L180 198 M91 328 L92 334 M111 329 L112 333 M178 302 L175 280"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>

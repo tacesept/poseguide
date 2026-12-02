@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Looking Away</title>
+  <defs>
+    <filter id="edge" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".72" result="outline"/>
+      <feFlood flood-color="#222923" flood-opacity=".55"/>
+      <feComposite in2="outline" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .skin {fill:var(--skin)}
+      .light {fill:var(--light)}
+      .mid {fill:var(--mid)}
+      .dark {fill:var(--dark)}
+      .hair {fill:var(--hair)}
+      .line {fill:none;stroke-width:1.15}
+      .fine {fill:none;stroke-width:.84}
+    </style>
+    <g id="drawing" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g aria-label="Profile and swept hair">
+      <path class="skin" d="M144 65 Q149 77 145 83 L138 91 L166 99 L179 89 L162 80 L159 61 Z"/>
+      <path class="skin" d="M140 40 Q150 29 162 34 Q175 39 174 53 Q172 64 161 71 L153 74 Q143 75 138 68 L135 66 L134 60 L130 58 Q129 57 132 54 L136 49 Z"/>
+      <path class="hair" d="M134 48 Q124 43 130 37 Q129 30 139 29 Q143 23 153 26 Q165 21 173 32 Q180 36 177 45 Q180 55 173 61 L166 69 L160 71 L160 62 Q166 61 165 54 Q163 50 159 54 L156 59 L153 51 L151 43 Q143 48 134 48 Z"/>
+      <path class="fine" d="M133 37 Q142 39 151 32 M154 30 Q163 28 170 34 M169 56 Q174 50 173 44"/>
+    </g>
+    <g aria-label="Cuffed trousers and flat shoes">
+      <path class="dark" d="M129 339 L147 340 L147 354 L141 357 L115 358 Q110 357 111 353 Q113 350 120 348 Z"/>
+      <path class="line" d="M112 354 L125 355 L145 351"/>
+      <path class="dark" d="M163 339 L180 339 L177 353 L173 357 L151 357 Q146 355 150 351 L160 347 Z"/>
+      <path class="line" d="M149 354 L173 353"/>
+      <path class="mid" d="M140 177 L174 175 Q180 190 178 204 L176 235 L183 271 L181 336 L163 342 L160 276 L150 245 L147 277 L149 337 L127 342 L122 279 L124 245 L126 207 Q125 193 130 181 Z"/>
+      <path class="line" d="M147 190 Q152 201 160 204 M168 191 Q167 204 161 210 L150 245 M128 275 Q134 280 141 278 M162 273 L173 280 M126 330 L148 328 L148 339 L127 342 Z M162 330 L181 327 L181 338 L163 341 Z"/>
+      <path class="fine" d="M154 194 L166 191 M169 212 Q167 228 168 237"/>
+    </g>
+    <g aria-label="Loose striped summer shirt and hanging arms">
+      <path class="skin" d="M130 120 L145 125 L141 149 L132 163 L121 186 L117 198 Q116 202 113 199 L114 192 L110 198 Q108 199 108 195 L109 185 L115 178 L124 154 Z"/>
+      <path class="light" d="M146 81 L156 84 L163 80 L178 87 Q186 90 188 100 L192 121 L178 128 Q180 145 176 161 L179 184 Q163 189 147 186 L128 185 Q132 157 128 139 L125 126 L116 121 L124 98 Q126 91 135 87 Z"/>
+      <path class="line" d="M146 81 L141 92 L147 100 L155 87 L165 95 L168 84 M155 87 Q151 108 152 129 M131 106 Q127 111 125 124 M117 117 L129 124 M176 122 L190 115 M130 178 Q145 181 154 179 M168 153 Q160 161 148 164 M134 100 L139 99"/>
+      <path class="fine" d="M137 109 Q134 120 135 134 M143 112 Q140 132 143 145 M161 101 Q165 117 162 132 M169 97 Q174 105 174 114 M141 155 L143 172 M158 164 L156 178"/>
+      <path class="skin" d="M179 127 L191 121 L190 144 Q189 152 185 161 L179 189 Q180 196 176 203 L172 209 Q169 210 171 205 L173 198 L169 203 Q166 203 168 198 L171 187 L175 160 Q177 151 177 144 Z"/>
+      <path class="line" d="M183 151 L181 158 M176 196 L174 203"/>
+    </g>
+    </g>
+    <mask id="tone" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="400">
+      <use href="#drawing" stroke="white" style="--skin:#393939;--light:#666;--mid:#444;--dark:#686868;--hair:#838383"/>
+    </mask>
+  </defs>
+  <g filter="url(#edge)">
+    <use href="#drawing" stroke="#fff9ea" mask="url(#tone)" style="--skin:#fff2dc;--light:#fff9e9;--mid:#3c4940;--dark:#202a25;--hair:#1f2822"/>
+  </g>
+</svg>
