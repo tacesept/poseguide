@@ -125,5 +125,5 @@ const templates: Omit<PoseTemplate, 'asset'>[] = [
 ]
 export const poses: PoseTemplate[] = templates.map((pose) => ({
   ...pose,
-  asset: '/poses/' + pose.id + '.svg',
+  asset: import.meta.env.BASE_URL + 'poses/' + pose.id + '.svg',
 }))

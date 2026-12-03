@@ -26,6 +26,10 @@ The build type-checks the project and writes a static site to `dist/`. Preview s
 
 Camera access requires a secure browser context. Localhost works for development on the same machine. An ordinary HTTP local-network IP on a phone may prevent camera access. Use an HTTPS staging deployment or a trusted HTTPS development endpoint for real-device testing. If an embedding site restricts camera permissions, open the app directly.
 
+## GitHub Pages
+
+In Settings → Pages → Build and deployment, select **GitHub Actions** as the source. Push the deployment workflow to `main`. The **Deploy PoseGuide to GitHub Pages** workflow installs dependencies, runs the unit tests, builds with the configured Pages path, and publishes `dist/`. You can also start it from the Actions tab. The deployment job reports the live URL.
+
 ## Implementation
 
 | Location | Responsibility |

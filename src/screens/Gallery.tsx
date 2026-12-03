@@ -28,7 +28,7 @@ export function Gallery({
         </div>
         <div className="hero-art" aria-hidden="true">
           <div className="blueprint" />
-          <img src="/camera-study.svg" alt="" />
+          <img src={import.meta.env.BASE_URL + 'camera-study.svg'} alt="" />
           <span className="aspect-note">3:4</span>
         </div>
       </section>
